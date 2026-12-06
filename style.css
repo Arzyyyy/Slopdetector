@@ -1,0 +1,74 @@
+/* Подсветка найденных клише внутри сообщения */
+.mes_text .slop-word {
+    border-bottom: 2px dashed #ff4d4f;
+    background-color: rgba(255, 77, 79, 0.14);
+    border-radius: 3px;
+    padding: 0 2px;
+    cursor: help;
+    transition: background-color 0.15s ease;
+}
+
+.mes_text .slop-word:hover {
+    background-color: rgba(255, 77, 79, 0.28);
+}
+
+/* Позиционирование родительского блока сообщения для бейджа */
+#chat .mes {
+    position: relative;
+}
+
+/* Бейдж со счетом в правом нижнем углу сообщения */
+.slop-badge {
+    position: absolute;
+    right: 10px;
+    bottom: 6px;
+    font-size: 11px;
+    line-height: 1;
+    font-weight: 600;
+    padding: 3px 7px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.45);
+    border: 1px solid var(--SmartThemeBorderColor, rgba(255, 255, 255, 0.2));
+    color: var(--SmartThemeBodyColor, #ddd);
+    opacity: 0.78;
+    pointer-events: auto;
+    user-select: none;
+    z-index: 2;
+}
+
+.slop-badge.slop-badge-alert {
+    background: rgba(210, 45, 45, 0.85);
+    border-color: #ff7875;
+    color: #fff;
+    opacity: 1;
+}
+
+/* Стили панели настроек расширения */
+#slop-detector-settings .slop-grid-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 8px 0;
+}
+
+#slop-detector-settings .slop-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+#slop-detector-settings .slop-field label {
+    font-size: 0.9em;
+    opacity: 0.9;
+}
+
+#slop-detector-settings .slop-rules-block {
+    margin-top: 6px;
+}
+
+#slop-detector-settings #slop_rules {
+    font-family: monospace;
+    font-size: 12px;
+    line-height: 1.4;
+    resize: vertical;
+}
